@@ -130,3 +130,6 @@ Listed in `TODO_VERIFY` in `src/content/site.js`:
 
 **No keyword volume, CPC or difficulty figures anywhere are estimated.** Where third-party tooling was
 unavailable, rows are labelled "SERP-validated opportunity — exact third-party volume unavailable".
+
+## Delegation
+When handing work to a subagent, use the `worker` agent instead of `fork`, unless the task needs this conversation's full context.
